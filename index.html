@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Money Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>💰 Money Manager</h1>
+
+    <!-- Summary -->
+    <div class="summary">
+        <h3>Income: ₹<span id="income">0</span></h3>
+        <h3>Expense: ₹<span id="expense">0</span></h3>
+        <h3>Balance: ₹<span id="balance">0</span></h3>
+    </div>
+
+    <!-- Form -->
+    <form id="transactionForm">
+        <input type="number" id="amount" placeholder="Amount" required>
+        <input type="date" id="date" required>
+
+        <select id="category">
+            <option value="">Select Category</option>
+            <option value="Income">Income</option>
+            <option value="Expense">Expense</option>
+        </select>
+
+        <input type="text" id="subcategory" placeholder="Sub-category">
+        <input type="text" id="description" placeholder="Description (optional)">
+        
+        <button type="submit">➕ Add Transaction</button>
+    </form>
+
+    <!-- Table -->
+    <table>
+        <thead>
+            <tr>
+                <th>Date</th>
+                <th>Type</th>
+                <th>Sub</th>
+                <th>Desc</th>
+                <th>Amount</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="transactionList"></tbody>
+    </table>
+
+    <script src="app.js"></script>
+</body>
+</html>
